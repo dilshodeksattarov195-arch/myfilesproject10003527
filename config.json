@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "invoicecync",
+        "uuid": 1491921,
+        "checksum": "bh2n6"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "production"
+    }
+}
